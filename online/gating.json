@@ -1,0 +1,11 @@
+{
+  "kept": 85,
+  "completion_tokens": 474,
+  "prompt_tokens": 13734,
+  "forced": 127,
+  "skipped_INVALID_ID": 92,
+  "skipped_TIMEOUT": 21,
+  "skipped_OLD_ADDRESS": 7,
+  "skipped_RATE_LIMIT": 7,
+  "estimated_retained_cny": 0.03126
+}

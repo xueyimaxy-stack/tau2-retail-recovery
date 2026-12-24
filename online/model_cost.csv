@@ -1,0 +1,4 @@
+policy,cases,successes,model_calls,prompt_tokens,completion_tokens,estimated_uncached_cny,estimated_cny_per_success
+retry,198,106,0,0,0,0.0,0.0
+typed,198,108,212,34274,1207,0.078204,0.00072411
+bounded,198,109,212,34274,1207,0.078204,0.00071747

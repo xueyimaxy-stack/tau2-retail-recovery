@@ -1,0 +1,18 @@
+{
+  "clean_pass": 46,
+  "routed_reads": 39,
+  "n": 198,
+  "calls": 357,
+  "model_calls": 46,
+  "success": 145,
+  "verified_once": 145,
+  "duplicates": 0,
+  "unwanted": 0,
+  "gained": 36,
+  "regressed": 0,
+  "completion_tokens": 276,
+  "prompt_tokens": 7494,
+  "calls_per_success": 2.46207,
+  "estimated_cny": 0.017196,
+  "estimated_cny_per_success": 0.00011859
+}

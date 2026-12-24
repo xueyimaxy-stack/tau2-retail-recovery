@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "episodes": 732,
+  "planned": 732,
+  "active_seconds": 83.071,
+  "utc": "2026-12-15T15:07:49.649548+00:00",
+  "requests_reserved": 424,
+  "answers": 424,
+  "reserved_ceiling_cny": 2.17088,
+  "unconfirmed_requests": 0,
+  "estimated_uncached_cny": 0.156408,
+  "prompt_tokens": 68548,
+  "completion_tokens": 2414
+}
