@@ -1,0 +1,9 @@
+{
+  "seconds_excluding_load_and_summary": 0.044213582994416356,
+  "episodes": 732,
+  "mode": "deterministic",
+  "partition": "test",
+  "input_sha256": "602df1b2b8dcebe87db01f0466cccaa94f6580c62d5f66814a04720b9a49de69",
+  "tool_cap": 2,
+  "model_cap": 0
+}
