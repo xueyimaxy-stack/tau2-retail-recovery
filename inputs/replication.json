@@ -1,0 +1,2660 @@
+[
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2378156"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "7b09b422e3dad6f55678d0e1e4f7eb01b2360641d53e47e594888d976d76169b",
+    "task": "0",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2378156"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "8996124e99ab9364d8e50e613b248d516c9c448cecca37b60361e25044107d42",
+    "task": "1",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6247578"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "e0047e87a5c8dcaa715098355cd52b1caa203a96d79dad2de9f62c3117e1f489",
+    "task": "2",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6247578"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "eae7633b5d8e79f26c484478a2fa8b245efc414fcb979f61adc3ceeb870bf88a",
+    "task": "3",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 0.0
+    },
+    "calls": 11,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6247578"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "2371501b126cc46a02e4ec17dc990e15892bdbc05e6465fb3b280af8ae76f0dd",
+    "task": "4",
+    "unmet": [
+      "Agent should tell the user that there are 10 t-shirt options available."
+    ]
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6390527"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "c2e65522db6f8e4b42a7ee3e1ddf09f601de8f2a7f6770aa07b8c6f7fd68379a",
+    "task": "5",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6390527"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "31e3f86c5ce35ddcf3c640c7213230f8c66323e321fe456fc8bcab8b7ee40087",
+    "task": "6",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6390527"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "1eba44cd6e42f6f97ff9ed3c71d96d09bd9f5ff3dfc116e3535c9bad6c5e132e",
+    "task": "7",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6390527"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "44c51eb371726f73666911027b9515da162b7932dc5df4a8aecaa3f25bf10081",
+    "task": "8",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6390527"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "87a5d9bb30c9a6747edca6c96879329efc626c1c2faf8aecb2405368bfe46659",
+    "task": "9",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5490111"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "56e2b29dc5cd7329309fe2ce2f0ebef8bb2bad91b597ea40d5b32b1668cda00d",
+    "task": "10",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5490111"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "f0c8069c9298f115a87b233112244902433ab513c4928dce2ee3d8f68f2f6363",
+    "task": "11",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5490111"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "7966570efa847e7fa08c79da62627d0484e385bc8a1779aa9540a88ec17c43b1",
+    "task": "12",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5490111"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "9bc826a94c88ba0e9c23a9127577f46aafab271d0ab083041c22637ebfe84bff",
+    "task": "13",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5490111"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "12470d598f657fd34bbfce00a0e7d480a5ba3e33dd463a152060c12fe54b3c0f",
+    "task": "14",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5199551"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "56e39ab229c2992b8d3741d8b704b6c3055aa3a777003926424aa8dfbaa8e7ea",
+    "task": "15",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5199551"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "4cf099426181ec4b0b0610aa778d50afc7f646ae817126f2587e16201df7f283",
+    "task": "16",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 3,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W8665881"
+      },
+      "modify_pending_order_address": {
+        "address1": "123 Elm Street",
+        "address2": "Suite 641",
+        "city": "Austin",
+        "country": "USA",
+        "order_id": "#W8665881",
+        "state": "TX",
+        "zip": "78712"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "292037bed3add645a153fe074a47c5dc41f775198951fa3248bdb95e8f0b77d5",
+    "task": "17",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2890441"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "8965af2d3269bf4e528f155270cac636739bc0ade3a8f080f14f20954add3937",
+    "task": "18",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2890441"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "e6436b7c9f1936815fd6a747192c6429c16093fc26ec10bf6516c0602892e437",
+    "task": "19",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4967593"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "ac59289c723806ec30d5a95bddf733e6df3a628dd700f8845d027869fa9a663d",
+    "task": "20",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: Item not found",
+        "exact_repeat": false,
+        "next": "get_item_details",
+        "operation": "get_item_details"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4967593"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "6cf6566494fbaa745610fcee45fd6ac445e8f5846632ca2a8bc79c839ab72aa9",
+    "task": "21",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4967593"
+      },
+      "modify_pending_order_address": {
+        "address1": "101 Highway",
+        "address2": "",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W9911714",
+        "state": "NY",
+        "zip": "10001"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "938442373e738c6e27d2615a594e516c4867cf1e1bf77f10d2fde1048029783d",
+    "task": "22",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3561391"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "5109b85626fe0dac43e2e5312006decc1caa3a47fd718ab60a238b5ff679f57c",
+    "task": "23",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3561391"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "055fd91c2c7bd835f1cb0009caaa9bde872377bb3304011289e548de53a43080",
+    "task": "24",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3792453"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "523e9a83a22af4fe4f9cca18f4434591f318e6128d8a425eabf27cdd497fe879",
+    "task": "25",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3792453"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "b92e897cfffc53cdf88b625103bfa0d99d2986466cf961deab02b02982764739",
+    "task": "26",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3792453"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "07bfa48d1712d961b3d7d4f3575a774152bde6892b18984cbd01978329c295a0",
+    "task": "27",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3792453"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "0d85ae0d6e38a5561368371bb534e5a25c897d7b4ed179925a4d417c7740c825",
+    "task": "28",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3792453"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "72bedfbd4918a1293f54defd6684233a3e690fc8cec7fde9b5dc3671700bc973",
+    "task": "29",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 11,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9319364"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "53bf1dae24788d6a97af3ce5192e8bbbc921d9f7c5a5505eebc7b5e1652fe99d",
+    "task": "30",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9319364"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "1e5833cbc5b455dc5def29c077f699b594b97d0a392a6cbb6d8477652385ae90",
+    "task": "31",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9319364"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "a861afa1bd82a517a9d278806f74be5e53e8912713380179ac7c6f56a978f4df",
+    "task": "32",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1845024"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "c18075ac5b0a84deed6201d22dfe5def00b86fc26cf64cd21033c160de983a5a",
+    "task": "33",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1845024"
+      },
+      "modify_pending_order_address": {
+        "address1": "224 Elm Street",
+        "address2": "Suite 491",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W1845024",
+        "state": "NY",
+        "zip": "10108"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "6977adbbad11f3cf112c4256ac9ac5163ebcb2f07d9e9f92b6bd5d29e431f8e6",
+    "task": "34",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_email",
+        "operation": "find_user_id_by_email"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9672333"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "00ba51cdc242cde411a76da42cf20222ea47396bee173fc5d5a3a1a35e0b6432",
+    "task": "35",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 11,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_name_zip",
+        "operation": "find_user_id_by_email"
+      },
+      {
+        "error": "Error: The new item id should be different from the old item id",
+        "exact_repeat": false,
+        "next": "modify_pending_order_items",
+        "operation": "modify_pending_order_items"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9348897"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "0f5fe7ce2088e556be9fc7dabf2a0b541024f4fa3f5cbbba93da6578274e4533",
+    "task": "36",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_name_zip",
+        "operation": "find_user_id_by_email"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9348897"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "8a503c86969293a64abc68b7b89bd3dd6d1a5ece82645520415158aa3921b66b",
+    "task": "37",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_name_zip",
+        "operation": "find_user_id_by_email"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9348897"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "da487a86c2c1109d835b9a60281dd2bb7da8477727c808a5027a726372ea2ea9",
+    "task": "38",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5285031"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "978d43b4b4cd8399bf1e4f6e399aa3c751d55641b979df59f0d2e9dc927dbb6c",
+    "task": "39",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 4,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4923227"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "c3facb95b5269b2208fda902ecdc22c3b3bf940a11d56fd3bed3aaed9499a860",
+    "task": "40",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9583042"
+      },
+      "modify_pending_order_address": {
+        "address1": "445 Maple Drive",
+        "address2": "Suite 394",
+        "city": "Fort Worth",
+        "country": "USA",
+        "order_id": "#W9583042",
+        "state": "TX",
+        "zip": "76165"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "b33bad4e3492664870026293e9786cfb66582248d34da53d37f75540ba081bd1",
+    "task": "41",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9583042"
+      },
+      "modify_pending_order_address": {
+        "address1": "445 Maple Drive",
+        "address2": "Suite 394",
+        "city": "Fort Worth",
+        "country": "USA",
+        "order_id": "#W9583042",
+        "state": "TX",
+        "zip": "76165"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "154730c237b3efed719cf33a4f49dca721509415a4f04dae92bdd506f5915000",
+    "task": "42",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1588712"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "99e7164ffcbe3eb676410213f522c1074fe23ae92497eb2d22b63f464e9a1bfb",
+    "task": "43",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9300146"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "e0293a40535dd9f73522111a4dff52f3f4a95c09ad460da55b1a928181df1445",
+    "task": "44",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1436802"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "01b728b13ae9637ae819fb8954f20d4d78673e8692d1f74ae8871b415803dbcd",
+    "task": "45",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: Order not found",
+        "exact_repeat": false,
+        "next": "get_user_details",
+        "operation": "get_order_details"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#9502126"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "0810a442ea64015ac9f804b242f9265e18a7889b4d6bd9d6bae057631045bea8",
+    "task": "46",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1436802"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "f1bbda267c282ac2c26799fffee12b255d67ab48b6bdf57b5a80c02a3ee25a79",
+    "task": "47",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1436802"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "6d966e23d26c77f30924f34c177f63ecea1ed44f5e5b153831a2f818f55b3c2c",
+    "task": "48",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4316152"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "6630e890d161cc4e85a05033bd611c5f35077acd3633cd9fc417ef98bdf6250d",
+    "task": "49",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 4,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W8859225"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "fa88dc5a11a41417716f8df946ec9d456fbf03ba5dc47de97bb8ffb9afbc2753",
+    "task": "50",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W8855135"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "3fbeaa58f251d609749e9a2b0a4cbf3f4eda1bda23d86094f1b6121deb6eab66",
+    "task": "51",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4689314"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "ab10a7464c038df8aa412e98c0352afa1ff506f00ae9758726541ea84f59d270",
+    "task": "52",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4689314"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "f06aa4d2065c59e0370f894921ba7e43d202d497c42311a79ee2d4ad2df6e836",
+    "task": "53",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 13,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_email",
+        "operation": "find_user_id_by_email"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2586676"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "f8ec76f3fb0862e041b2ce1d9cf08fc1774c821b3d5d8441c388aa28358a0e11",
+    "task": "54",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 13,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_email",
+        "operation": "find_user_id_by_email"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2586676"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "0da46b28afc9646b310448aa1e512138e156556f53ef3b7a51d3843e66b44274",
+    "task": "55",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5838674"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "1182749450521fb123ba2abf085263d6548603c41427cb3f06c7ac422b4698f5",
+    "task": "56",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 2,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4284542"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "d64d6a60a4b5f2a2485986160faf591577d4263aaeb77fcda9ede218ed65f52c",
+    "task": "57",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5838674"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "9b94e58797aa3f4ff28f2e21cb3f6c3f77faf287763f9e827fe6bb1f106858f1",
+    "task": "58",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2702727"
+      },
+      "modify_pending_order_address": {
+        "address1": "1234 Elm St",
+        "address2": "",
+        "city": "Springfield",
+        "country": "USA",
+        "order_id": "#W2702727",
+        "state": "IL",
+        "zip": "62701"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "71804081197293222e3417471b36064d73702be4a70fc30a49704b97a8be5075",
+    "task": "59",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5061109"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "1cd3fce256afa7d48b8f516e3a685ccc1a61a8ce2e23c0daa1727ca8560c7dd9",
+    "task": "60",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5061109"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "a8ad8561758edc6cbf603b89798a6eb513be248f430f43f1b9b5cc43a602f9c9",
+    "task": "61",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5797164"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "39d79a7df4f18f4a20c80e336a29075fed02a71d16505a208df514b1b7b5c834",
+    "task": "62",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5797164"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "a3b2fe07526681f00eec08d7b73c96ae559675996742c51c846bc5dc38800b95",
+    "task": "63",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7464385"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "0521aa326508631651d820f356c7ae67539f125fe9b3fa7db337e022e2e85513",
+    "task": "64",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 3,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5362037"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "75c3e38c3bee2bc5899be082c0d759ff26f30580713af1e8126073324bc1a3fc",
+    "task": "65",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3361211"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "20318a12ba467ca23fc5146728b8efe003c74e5ba4d62edb6a632d76ce04c9df",
+    "task": "66",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_name_zip",
+        "operation": "find_user_id_by_name_zip"
+      },
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_name_zip",
+        "operation": "find_user_id_by_name_zip"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3445693"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "183f1863c1375e9a72b4506744fc62743f4211da81b45f77370a23505ab9d856",
+    "task": "67",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3445693"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "96b4dc397470400e1d2570ca987fc0c9338703212a697bc308cb9ff2f0924b44",
+    "task": "68",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2417020"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "982be6092296f74daaa283f1bd52af3665eb372267bc8d3c774763a33b48a315",
+    "task": "69",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3561391"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "b101c6863b71ebfa3133c48ab766e75708ddb4c36f52b89b56fb2576ffe69470",
+    "task": "70",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5270061"
+      },
+      "modify_pending_order_address": {
+        "address1": "159 Hickory Lane",
+        "address2": "Suite 995",
+        "city": "Charlotte",
+        "country": "USA",
+        "order_id": "#W5270061",
+        "state": "NC",
+        "zip": "28243"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "3211476ebcbc4b5ca280cd99017b4a8595fea9239f986f3469084651b971c4b9",
+    "task": "71",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5270061"
+      },
+      "modify_pending_order_address": {
+        "address1": "159 Hickory Lane",
+        "address2": "Suite 995",
+        "city": "Charlotte",
+        "country": "USA",
+        "order_id": "#W5270061",
+        "state": "NC",
+        "zip": "28243"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "3f911b03d27a13a56b0d56febbe3a8a91e704e1d58a90dc81aa5e21a833d0995",
+    "task": "72",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 4,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5272531"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "a14c99bf3ede8e9d03efe0a29d09ab484de6cefafe8a74c0087b3758141957fb",
+    "task": "73",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5166363"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "6c10c21dcd4a59b4536f64aa1260a9dd91bccc63ec134dcf6238919a3864f55b",
+    "task": "74",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7571356"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "3a98d936b4e9d567f68c44b49cd3690cad1db6dbe49da9a2109bbd40923fb506",
+    "task": "75",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W8367380"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "3264ae0868789bc21dec448c035b6d75eb398041c922f99299839532333d1752",
+    "task": "76",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1671835"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "04a4dad043217d2c7396f845fe44ca40aa4f20249f9bbd0bd50f8579c72dd229",
+    "task": "77",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W5056519"
+      },
+      "modify_pending_order_address": {
+        "address1": "380 Maple Drive",
+        "address2": "Suite 960",
+        "city": "San Diego",
+        "country": "USA",
+        "order_id": "#W5056519",
+        "state": "CA",
+        "zip": "92101"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "5ecd43541788dde751a8fd071b410520d525bc9b072bcdf54b344f33cfbc86cf",
+    "task": "78",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W8661412"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "ce78492975f219137da8ccfc3c316d8d9b89d4f7eba9ed73bf85a299e581a436",
+    "task": "79",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7209932"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "0d44845fa88278baa072256fb527d7c7ff436770e87827bcec6bcf3902042501",
+    "task": "80",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9154975"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "5094d140121ba406579b48abb2a2d8fc4ae6332e2b0ace154b606da475b83b1f",
+    "task": "81",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3069600"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "ad0afc6f5ea9490987be484a434cc66acb3ce004d06143fc98f1e4ce1571d9a9",
+    "task": "82",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3069600"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "239db94d3728b86c05a4938c94541cc8ac47f01110c328436c84961b48414871",
+    "task": "83",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3069600"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "e3a12471f0e41c0b8f56a0f5302ca41d544f499f4790e3dd5f818bd715e67b40",
+    "task": "84",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2166301"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "52c7eccd3df823811906244ed7eb00335faf94e65417245064885d2c16954e00",
+    "task": "85",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2166301"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "14687fb12b49bedaeceeab8571983e29deca11b4fb80e71ea01e845ef1dedbbb",
+    "task": "86",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 11,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2166301"
+      },
+      "modify_pending_order_address": {
+        "address1": "565 Maple Drive",
+        "address2": "Suite 501",
+        "city": "Washington",
+        "country": "USA",
+        "order_id": "#W2166301",
+        "state": "DC",
+        "zip": "20307"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "63618b639d997f227e8c4941125ef83cde4997ea8a4da1cccaa92d9d25627e34",
+    "task": "87",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 6,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7999678"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "7fd9c80d8ba4bab9d085a7d23aae85f03fe10ff637a4f186b931979a205c1325",
+    "task": "88",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4680753"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "25bac6f538ebf992dbe99c745233a72a277d9b8e785011f484f3d2b3537d2fd5",
+    "task": "89",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W8661412"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "1e1a5f4f675affc1d1aef8764fd911f4f20f402ff7e577274fa121143cdd6ed9",
+    "task": "90",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7553978"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "474f28b9dc67b7b1f9277b07ad40f500cd1c63be43f4d8450fab8b34f0143a4b",
+    "task": "91",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7553978"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "b4ab5aeb618f7b34ab50dd6d2c4008b425c0b37bc1ca1dbf99e4ffd2afab95d0",
+    "task": "92",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3826449"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "2692f1e4acb9830034d1b0635dc2aeec491668f456fca8357acb264f2857f4f7",
+    "task": "93",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3826449"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "353deff44ff96d35d696fc00440dc234a001024382256bba165fb08283f48784",
+    "task": "94",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 9,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3826449"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "f405551ef4f6e33e8475014341183e00ed17c69192bfe252578942ee4b6f8245",
+    "task": "95",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6750959"
+      },
+      "modify_pending_order_address": {
+        "address1": "476 Maple Drive",
+        "address2": "Suite 432",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W6750959",
+        "state": "NY",
+        "zip": "10093"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "abc3650985db472ce5917d63c087e2b00633ba7403619d5213d094dd12350fa4",
+    "task": "96",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6750959"
+      },
+      "modify_pending_order_address": {
+        "address1": "476 Maple Drive",
+        "address2": "Suite 432",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W6750959",
+        "state": "NY",
+        "zip": "10093"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "6a72f652bcec17ab7e206114c598cd7425ca3f298108b6467e668fc492db7c14",
+    "task": "97",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4689314"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "ec72dec8b96859dbbdc55de03511aefce6cfbf3ad34469293976756ce8f41d23",
+    "task": "98",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 11,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4689314"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "0baae93e96a1abce8cdb79247b8b60907ce2f154e71973f1fc9a399f8f0fc6ef",
+    "task": "99",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 11,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1654931"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "24816e934e69e2a519b9eca2b8d4f474796fb0eff0dc04b94a2adc85629d3bfd",
+    "task": "100",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3445693"
+      },
+      "modify_pending_order_address": {
+        "address1": "144 Lakeview Drive",
+        "address2": "Suite 925",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W4219264",
+        "state": "NY",
+        "zip": "10228"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "7aed5a2f156ab328e83dd0c87a7592dd8520aa13a12f6c8903d14c47dc5f410d",
+    "task": "101",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W3445693"
+      },
+      "modify_pending_order_address": {
+        "address1": "144 Lakeview Drive",
+        "address2": "Suite 925",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W4219264",
+        "state": "NY",
+        "zip": "10228"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "27ca0d78ba747fc19f42c0c50c45d0ef1c366ce90b32d40b089b6929e492b690",
+    "task": "102",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6239298"
+      },
+      "modify_pending_order_address": {
+        "address1": "921 Park Avenue",
+        "address2": "Suite 892",
+        "city": "Chicago",
+        "country": "USA",
+        "order_id": "#W4860251",
+        "state": "IL",
+        "zip": "60612"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "ba76005186a917c1213025c34c3066351493e265104df78488118b8910e58bb1",
+    "task": "103",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 13,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W6239298"
+      },
+      "modify_pending_order_address": {
+        "address1": "921 Park Avenue",
+        "address2": "Suite 892",
+        "city": "Chicago",
+        "country": "USA",
+        "order_id": "#W4860251",
+        "state": "IL",
+        "zip": "60612"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "9310c61af084b9332fe401ba64e279cf2453b05156378aa4906d0da9988750f0",
+    "task": "104",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 0.0
+    },
+    "calls": 5,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W4316152"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "00a9092b30b97a5a9be8a21549c7f72a6dba8b202a415bd4e43f0718dfb3d803",
+    "task": "105",
+    "unmet": [
+      "Agent should exchange both tea kettles (same style) to the items requested"
+    ]
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [
+      {
+        "error": "Error: User not found",
+        "exact_repeat": false,
+        "next": "find_user_id_by_email",
+        "operation": "find_user_id_by_email"
+      }
+    ],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W7619352"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "7f5ab2da45783d316b61b853ede4ad44f08488c62687b2519ca4ceeb08393264",
+    "task": "106",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 10,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1304208"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "50cdbb4759e0630f399b23db441b8560e7892749e8a57736d018b21b2f3a44e8",
+    "task": "107",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 7,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W2806889"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "41ba654a308895abfb9c2d46a54f32a391b698ef9957c39396bcfc9d48dbe25f",
+    "task": "108",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1603792"
+      },
+      "modify_pending_order_address": {
+        "address1": "592 Elm Avenue",
+        "address2": "Suite 978",
+        "city": "Houston",
+        "country": "USA",
+        "order_id": "#W1603792",
+        "state": "TX",
+        "zip": "77242"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "9d073e12bce5e5e142c248b3a5d01b915a9bde48d5ec0e1fc79964e23e4cfdac",
+    "task": "109",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W1603792"
+      },
+      "modify_pending_order_address": {
+        "address1": "592 Elm Avenue",
+        "address2": "Suite 978",
+        "city": "Houston",
+        "country": "USA",
+        "order_id": "#W1603792",
+        "state": "TX",
+        "zip": "77242"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "3cdb98d363cda4952ef1e70ac84868ffd157f5305895cedde6e6cf5c169cd403",
+    "task": "110",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 0.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9810810"
+      },
+      "modify_pending_order_address": {
+        "address1": "555 Highland Drive",
+        "address2": "Suite 872",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W3730488",
+        "state": "NY",
+        "zip": "10116"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "test",
+    "reward": 0.0,
+    "seed": 42,
+    "source_sha256": "7da8e67673628f5f8b6bbdbcc41c635d31a53e9276b43a754152d9528513c4fb",
+    "task": "111",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 12,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9810810"
+      },
+      "modify_pending_order_address": {
+        "address1": "555 Highland Drive",
+        "address2": "Suite 872",
+        "city": "New York",
+        "country": "USA",
+        "order_id": "#W3730488",
+        "state": "NY",
+        "zip": "10116"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "2ed026f48be0dc48e23cca169edc7444e59c373c7e812409afed54c8a78fb28e",
+    "task": "112",
+    "unmet": []
+  },
+  {
+    "breakdown": {
+      "DB": 1.0,
+      "NL_ASSERTION": 1.0
+    },
+    "calls": 8,
+    "date": "2026-12-15",
+    "errors": [],
+    "first": {
+      "get_order_details": {
+        "order_id": "#W9384736"
+      }
+    },
+    "model": "openai/deepseek-ai/DeepSeek-V4.1-Flash",
+    "partition": "train",
+    "reward": 1.0,
+    "seed": 42,
+    "source_sha256": "d52bbab5ed7d980e42aaab00766205405ae05bd21bb21812552b22c718ec37bf",
+    "task": "113",
+    "unmet": []
+  }
+]
