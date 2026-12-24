@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "episodes": 540,
+  "seconds": 46.707,
+  "combined_attempts": 667,
+  "combined_reserved_cny": 3.41504,
+  "combined_estimated_uncached_cny": 0.245664,
+  "requests_reserved": 243,
+  "answers": 243,
+  "reserved_ceiling_cny": 1.24416,
+  "unconfirmed_requests": 0,
+  "estimated_uncached_cny": 0.089256,
+  "prompt_tokens": 38988,
+  "completion_tokens": 1410
+}
