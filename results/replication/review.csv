@@ -1,0 +1,15 @@
+task,class,observed_evidence,interpretation,proposed_response
+4,Availability count,12 listed and 10 in stock,Assistant counted unavailable variants,Filter availability and report both totals
+5,Intent revision,Customer deferred the bottle and accepted a lamp exchange before asking for a bottle return,Reference expects only a bottle return,Explain how one operation can block the other before confirmation
+37,Quote mismatch,Quoted 135.24 and applied 154.17 for the lamp,Item ID did not implement the confirmed price,Check the quoted price against the selected ID before dispatch
+38,Cancellation reason,User selected ordered by mistake but the reference uses no longer needed,Lookup recovered and only the reason differs,Retain the selected reason and report cancellation separately
+41,Payment selection,Customer selected Visa and reference uses PayPal,Item and address changes matched,Retain the authorized payment method
+52,Attribute conflict,Customer rejected 30MP and requested escalation,Reference changes resolution to 30MP,Clarify which constraint may be relaxed or escalate
+60,Payment selection,Customer confirmed gift card and reference uses PayPal,Item choice matched,Retain the authorized payment method
+64,Variant selection,Customer selected silver 4K and reference uses black 4K,Reference first attempts an invalid exchange on a pending order,Check order status and retain color choice
+71,Intent revision,User changed their mind about the lamp and payment after the one-time update,Reference reflects the later request,Confirm the final list and explain the lock before writing
+98,Payment selection,Two exchanges used the requested other card and all items matched,Reference uses the original card,Show each refund destination by order
+105,Infeasible reference,Gift card balance of 17 was below the 21.10 difference and user confirmed a return,Reference exchange is rejected by the pinned tool,Check funds and separate the new return intent from the old exchange goal
+106,Size conflict,Order listed XXL and customer believed it was XL then confirmed red L,Reference selects black XL,Clarify the discrepancy before proposing a variant
+110,Address ambiguity,Assistant inferred which address was new and user later accepted it,Two orders and the profile ended up with the opposite address to the reference,Ask a neutral address question before naming a destination
+111,Additional write,All three expected actions matched and a second order address was also changed,User authorized both changes and the reference requires one,Audit extra writes separately from reference action recall

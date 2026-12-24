@@ -1,0 +1,15 @@
+task,recorded_db_match,proposed_writes,reference_writes,proposed_rejected,reference_rejected,differing_fields
+4,1,2,2,,,
+5,0,1,1,,,orders.exchange_items|orders.exchange_new_items|orders.exchange_payment_method_id|orders.exchange_price_difference|orders.return_items|orders.return_payment_method_id|orders.status
+37,0,1,1,,,orders.items|orders.payment_history
+38,0,1,1,,,orders.cancel_reason
+41,0,4,4,,,orders.payment_history
+52,0,0,1,,,orders.exchange_items|orders.exchange_new_items|orders.exchange_payment_method_id|orders.exchange_price_difference|orders.status
+60,0,1,1,,,orders.payment_history|users.payment_methods
+64,0,1,2,,exchange_delivered_order_items,orders.items|orders.payment_history
+71,0,2,2,,,orders.items|orders.payment_history|users.payment_methods
+98,0,3,3,,,orders.exchange_payment_method_id|orders.exchange_payment_method_id
+105,0,1,1,,exchange_delivered_order_items,orders.return_items|orders.return_payment_method_id|orders.status
+106,0,1,1,,,orders.exchange_new_items|orders.exchange_price_difference
+110,0,3,3,,,orders.address|orders.address|users.address
+111,0,4,3,,,orders.address

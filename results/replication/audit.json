@@ -1,0 +1,25 @@
+{
+  "tasks": 114,
+  "failures": 14,
+  "errors": 12,
+  "error_tasks": 10,
+  "errors_in_failed_tasks": [
+    "37",
+    "38",
+    "106"
+  ],
+  "next_calls": 12,
+  "exact_repeats": 0,
+  "failure_classes": {
+    "NL_ASSERTION": 1,
+    "DB": 12,
+    "DB+NL_ASSERTION": 1
+  },
+  "read_and_write_tools": {
+    "get_item_details": 1,
+    "find_user_id_by_email": 7,
+    "modify_pending_order_items": 1,
+    "get_order_details": 1,
+    "find_user_id_by_name_zip": 2
+  }
+}

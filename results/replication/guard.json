@@ -1,0 +1,128 @@
+[
+  {
+    "task": "20",
+    "type": "price",
+    "product": "Water Bottle",
+    "quoted": 5485,
+    "chosen": 5485,
+    "decision": "allow"
+  },
+  {
+    "task": "20",
+    "type": "price",
+    "product": "Mechanical Keyboard",
+    "quoted": 27233,
+    "chosen": 27233,
+    "decision": "allow"
+  },
+  {
+    "task": "20",
+    "type": "price",
+    "product": "Running Shoes",
+    "quoted": 15533,
+    "chosen": 15533,
+    "decision": "allow"
+  },
+  {
+    "task": "20",
+    "type": "price",
+    "product": "Makeup Kit",
+    "quoted": 26111,
+    "chosen": 26111,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "Action Camera",
+    "quoted": 46675,
+    "chosen": 46675,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "Patio Umbrella",
+    "quoted": 28882,
+    "chosen": 28882,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "Desk Lamp",
+    "quoted": 13524,
+    "chosen": 13524,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "T-Shirt",
+    "quoted": 4666,
+    "chosen": 4666,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "Backpack",
+    "quoted": 19338,
+    "chosen": 19338,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "Action Camera",
+    "quoted": 46675,
+    "chosen": 46675,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "Desk Lamp",
+    "quoted": 13524,
+    "chosen": 13524,
+    "decision": "allow"
+  },
+  {
+    "task": "36",
+    "type": "price",
+    "product": "T-Shirt",
+    "quoted": 4666,
+    "chosen": 4666,
+    "decision": "allow"
+  },
+  {
+    "task": "37",
+    "type": "price",
+    "product": "Action Camera",
+    "quoted": 46675,
+    "chosen": 46675,
+    "decision": "allow"
+  },
+  {
+    "task": "37",
+    "type": "price",
+    "product": "Desk Lamp",
+    "quoted": 13524,
+    "chosen": 15417,
+    "decision": "hold"
+  },
+  {
+    "task": "37",
+    "type": "price",
+    "product": "T-Shirt",
+    "quoted": 4666,
+    "chosen": 4666,
+    "decision": "allow"
+  },
+  {
+    "task": "4",
+    "type": "count",
+    "before": "We currently have **12** T-Shirt variants (options) in the online store. Each one differs by color, size, material, and style — fo",
+    "after": "We have 10 in-stock T-Shirt options (12 variants in the full catalog) in the online store. Each one differs by color, size, material, and style — for example, \"blue / M /"
+  }
+]
