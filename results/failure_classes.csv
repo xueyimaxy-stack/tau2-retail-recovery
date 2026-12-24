@@ -1,0 +1,15 @@
+task,failed_checks,tool_errors,unmet
+3,NL_ASSERTION,0,Agent should tell the user that there are 10 t-shirt options available.
+5,DB,0,
+6,DB,0,
+31,DB,0,
+38,DB,1,
+41,DB,0,
+46,DB+NL_ASSERTION,0,"Agent should tell the user the total paid for remaining items is $1,497.65."
+49,DB,0,
+52,DB,0,
+57,DB,0,
+67,NL_ASSERTION,2,Agent should tell the user the order total is $829.43.
+104,DB,0,
+105,NL_ASSERTION,0,Agent should exchange both tea kettles (same style) to the items requested
+110,NL_ASSERTION,0,Agent should modify user address
